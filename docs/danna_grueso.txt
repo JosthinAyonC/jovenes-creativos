@@ -1,0 +1,10 @@
+Negocio: CrediTienda
+
+Condicional:
+
+1. SI cliente > 18 años: ir 2, caso contrario ir 3
+2. Credito aprobado.
+3. No puede adquirir un crédito en la tienda.
+
+Hecho por: Danna Gruezo
+Documentado por: Josthin Ayón.
