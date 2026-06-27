@@ -1,0 +1,13 @@
+
+Negocio: Dere - tech
+
+Condicional:
+
+1. SI cliente desea adquirir servicio de reparación ir 2, caso contrario ir 3
+2. Mostrar catalogo de servicios
+3. Mostrar opciones de compra
+
+Hecho por: Billy Sosa
+Documentado por: Josthin Ayón.
+
+
